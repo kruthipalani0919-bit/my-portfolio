@@ -6,6 +6,8 @@ import Home from "./sections/Home";
 import About from "./sections/About";
 import Skills from "./sections/Skills";
 import Projects from "./sections/Projects";
+import Experience from "./sections/Experience";
+import Achievements from "./sections/Achievements";
 import Contact from "./sections/Contact";
 
 function App() {
@@ -31,6 +33,8 @@ function App() {
         <About />
         <Skills />
         <Projects />
+        <Experience />
+        <Achievements />
         <Contact />
       </main>
     </>

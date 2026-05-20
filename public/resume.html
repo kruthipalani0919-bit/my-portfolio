@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>P B S Kruthi - Resume</title>
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --line: #dbe4f0;
+        --accent: #2563eb;
+        --soft: #eff6ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+        color: var(--text);
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.55;
+      }
+
+      .page {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 40px 32px 48px;
+      }
+
+      .header {
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 28px;
+        background: #fff;
+        box-shadow: 0 20px 60px rgba(15, 23, 42, 0.06);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 34px;
+        letter-spacing: -0.03em;
+      }
+
+      .headline {
+        margin: 10px 0 0;
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 15px;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+      }
+
+      .summary {
+        margin-top: 18px;
+        color: var(--muted);
+        max-width: 760px;
+      }
+
+      .contact {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 14px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: var(--soft);
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 22px;
+        margin-top: 22px;
+      }
+
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        padding: 24px;
+        background: #fff;
+        box-shadow: 0 16px 40px rgba(15, 23, 42, 0.04);
+      }
+
+      h2 {
+        margin: 0 0 16px;
+        font-size: 18px;
+        letter-spacing: -0.02em;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 18px;
+      }
+
+      li + li {
+        margin-top: 10px;
+      }
+
+      .section {
+        margin-top: 22px;
+      }
+
+      .stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .chip {
+        padding: 9px 12px;
+        border-radius: 999px;
+        background: #f8fafc;
+        border: 1px solid var(--line);
+        font-size: 13px;
+        color: #1e293b;
+      }
+
+      .project {
+        padding: 16px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .project:first-of-type {
+        border-top: 0;
+        padding-top: 0;
+      }
+
+      .project h3,
+      .experience h3 {
+        margin: 0;
+        font-size: 15px;
+      }
+
+      .meta {
+        margin-top: 4px;
+        color: var(--accent);
+        font-size: 13px;
+        font-weight: 700;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .small {
+        font-size: 13px;
+      }
+
+      .two-col {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      @media (max-width: 760px) {
+        .page {
+          padding: 18px;
+        }
+
+        .grid,
+        .two-col {
+          grid-template-columns: 1fr;
+        }
+
+        h1 {
+          font-size: 28px;
+        }
+      }
+
+      @media print {
+        body {
+          background: #fff;
+        }
+
+        .page {
+          padding: 0;
+          max-width: none;
+        }
+
+        .card,
+        .header {
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="header">
+        <p class="headline">Resume</p>
+        <h1>P B S Kruthi</h1>
+        <p class="summary">
+          Second-year Computer Science and Information Technology student focused on full stack development, modern web technologies, AI-driven tools, and practical project delivery through hackathons and internships.
+        </p>
+        <div class="contact">
+          <span class="pill">GitHub: github.com/kruthipalani0919-bit</span>
+          <span class="pill">LinkedIn: linkedin.com/in/kruthi-palani-340573339</span>
+          <span class="pill">Location: India</span>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="card">
+          <h2>Technical Skills</h2>
+          <div class="section">
+            <p class="small"><strong>Languages:</strong> C, Python, Java, JavaScript, PHP, HTML, CSS</p>
+            <p class="small"><strong>Frameworks:</strong> React.js, Node.js, Express.js</p>
+            <p class="small"><strong>Tools:</strong> Git, GitHub, Postman</p>
+            <p class="small"><strong>Databases:</strong> MySQL, MongoDB, PostgreSQL</p>
+            <p class="small"><strong>Core Concepts:</strong> Data Structures, REST APIs, Authentication (JWT, OAuth), DBMS</p>
+          </div>
+
+          <div class="section">
+            <h2>Experience</h2>
+            <div class="experience">
+              <h3>Full Stack Developer - S.R.K.R Engineering College</h3>
+              <p class="meta">Technical Experience</p>
+              <ul class="muted small">
+                <li>Contributed to the development and maintenance of the official college website.</li>
+                <li>Improved user experience through responsive and structured web design.</li>
+                <li>Collaborated with content teams to maintain consistent branding across pages.</li>
+                <li>Enhanced website functionality using modern web technologies.</li>
+              </ul>
+            </div>
+            <div class="experience" style="margin-top: 18px;">
+              <h3>Digital Marketing & Design Intern - Bhimavaram Digitals</h3>
+              <p class="meta">Completed during 1st year of B.Tech</p>
+              <ul class="muted small">
+                <li>Designed engaging marketing creatives for social media campaigns.</li>
+                <li>Supported brand visibility and audience engagement initiatives.</li>
+                <li>Gained practical experience with digital marketing and design tools in a startup environment.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Highlights</h2>
+          <div class="two-col">
+            <div class="pill">2nd Place - 24 Hour Hackathon</div>
+            <div class="pill">CGPA: 9.63</div>
+            <div class="pill">Google Cloud Generative AI Virtual Internship</div>
+            <div class="pill">Certifications & Workshops</div>
+          </div>
+
+          <div class="section">
+            <h2>Selected Projects</h2>
+            <div class="project">
+              <h3>Personal Portfolio Website</h3>
+              <p class="meta">React, Tailwind CSS, Framer Motion</p>
+              <p class="muted small">Responsive and animated portfolio website showcasing projects, technical skills, achievements, and contact functionality with modern UI/UX practices.</p>
+            </div>
+            <div class="project">
+              <h3>Sports Equipment Booking Portal</h3>
+              <p class="meta">HTML, CSS, JavaScript, PHP, MySQL</p>
+              <p class="muted small">Web-based sports equipment booking system developed during a 24-hour hackathon. Secured 2nd place by implementing efficient booking management and responsive UI design.</p>
+            </div>
+            <div class="project">
+              <h3>LinkVault Website</h3>
+              <p class="meta">React, Node.js, Express.js, MongoDB</p>
+              <p class="muted small">Modern link management platform for storing, organizing, and accessing important links efficiently with clean UI and backend integration.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
