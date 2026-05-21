@@ -117,10 +117,6 @@ const Contact = () => {
 
   return (
     <section id="contact" className="relative px-6 py-24">
-      <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <div className="absolute left-0 top-24 h-72 w-72 rounded-full bg-blue-500/10 blur-3xl" />
-      </div>
-
       <motion.div
         initial={{ opacity: 0, y: 36 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -128,8 +124,8 @@ const Contact = () => {
         viewport={{ once: true, amount: 0.2 }}
         className="relative mx-auto grid max-w-6xl gap-6 lg:grid-cols-[0.85fr_1.15fr]"
       >
-        <div className="rounded-3xl border border-white/10 bg-white/5 p-8 shadow-[0_20px_70px_rgba(0,0,0,0.28)] backdrop-blur-xl md:p-10">
-          <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/20 px-4 py-2 text-xs font-medium uppercase tracking-[0.28em] text-gray-300">
+        <div className="rounded-3xl border border-gray-800 bg-gray-900 p-8 shadow-xl md:p-10">
+          <p className="mb-3 inline-flex items-center gap-2 rounded-full border border-gray-800 bg-[#0B0F19] px-4 py-2 text-xs font-medium uppercase tracking-[0.28em] text-gray-400">
             Contact
           </p>
 
@@ -137,23 +133,23 @@ const Contact = () => {
             Let’s build something useful together.
           </h2>
 
-          <p className="mt-5 text-sm leading-7 text-gray-400 md:text-base">
+          <p className="mt-5 text-sm leading-relaxed text-gray-400 md:text-base">
             I’m open to internships, collaborations, and opportunities where I can contribute to real product work while continuing to learn.
           </p>
 
-          <div className="mt-8 space-y-4 text-sm text-gray-300">
-            <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-black/20 px-4 py-3">
-              <Mail size={16} className="text-blue-300" />
+          <div className="mt-8 space-y-4 text-sm text-gray-400">
+            <div className="flex items-center gap-3 rounded-2xl border border-gray-800 bg-[#0B0F19] px-4 py-3">
+              <Mail size={16} className="text-blue-500" />
               <span>Best for project discussions, internship opportunities, and collaboration invites.</span>
             </div>
 
-            <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-black/20 px-4 py-3">
-              <MapPin size={16} className="text-blue-300" />
+            <div className="flex items-center gap-3 rounded-2xl border border-gray-800 bg-[#0B0F19] px-4 py-3">
+              <MapPin size={16} className="text-blue-500" />
               <span>Available for remote and on-site opportunities.</span>
             </div>
 
-            <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-black/20 px-4 py-3">
-              <MessageSquare size={16} className="text-blue-300" />
+            <div className="flex items-center gap-3 rounded-2xl border border-gray-800 bg-[#0B0F19] px-4 py-3">
+              <MessageSquare size={16} className="text-blue-500" />
               <span>Fast response for professional outreach.</span>
             </div>
           </div>
@@ -162,11 +158,11 @@ const Contact = () => {
         <form
           ref={form}
           onSubmit={sendEmail}
-          className="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-[0_20px_70px_rgba(0,0,0,0.3)] backdrop-blur-xl md:p-8"
+          className="rounded-3xl border border-gray-800 bg-gray-900 p-6 shadow-xl md:p-8"
         >
           <div className="grid gap-4 md:grid-cols-2">
             <div>
-              <label htmlFor="name" className="mb-2 block text-sm text-gray-300">
+              <label htmlFor="name" className="mb-2 block text-sm font-medium text-gray-400">
                 Full Name
               </label>
               <input
@@ -176,15 +172,15 @@ const Contact = () => {
                 value={formData.name}
                 onChange={handleChange}
                 placeholder="Your name"
-                className={`w-full rounded-2xl border bg-black/20 px-4 py-3 text-white outline-none transition placeholder:text-gray-500 focus:border-blue-400/40 focus:bg-white/10 ${
-                  errors.name ? "border-rose-400/60" : "border-white/10"
+                className={`w-full rounded-2xl border bg-[#0B0F19] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-blue-500 focus:ring-1 focus:ring-blue-500/20 ${
+                  errors.name ? "border-red-500/60" : "border-gray-800"
                 }`}
               />
-              {errors.name && <p className="mt-2 text-sm text-rose-300">{errors.name}</p>}
+              {errors.name && <p className="mt-2 text-sm text-red-500">{errors.name}</p>}
             </div>
 
             <div>
-              <label htmlFor="email" className="mb-2 block text-sm text-gray-300">
+              <label htmlFor="email" className="mb-2 block text-sm font-medium text-gray-400">
                 Email Address
               </label>
               <input
@@ -194,11 +190,11 @@ const Contact = () => {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="you@example.com"
-                className={`w-full rounded-2xl border bg-black/20 px-4 py-3 text-white outline-none transition placeholder:text-gray-500 focus:border-blue-400/40 focus:bg-white/10 ${
-                  errors.email ? "border-rose-400/60" : "border-white/10"
+                className={`w-full rounded-2xl border bg-[#0B0F19] px-4 py-3 text-white outline-none transition placeholder:text-gray-600 focus:border-blue-500 focus:ring-1 focus:ring-blue-500/20 ${
+                  errors.email ? "border-red-500/60" : "border-gray-800"
                 }`}
               />
-              {errors.email && <p className="mt-2 text-sm text-rose-300">{errors.email}</p>}
+              {errors.email && <p className="mt-2 text-sm text-red-500">{errors.email}</p>}
             </div>
           </div>
 

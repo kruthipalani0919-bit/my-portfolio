@@ -28,7 +28,7 @@ function App() {
   return (
     <>
       <Navbar />
-      <main className="pt-20 bg-gray-950 text-white">
+      <main className="pt-20 bg-transparent text-white">
         <Home />
         <About />
         <Skills />

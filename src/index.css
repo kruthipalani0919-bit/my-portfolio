@@ -8,10 +8,8 @@ html {
 
 body {
   margin: 0;
-  background:
-    radial-gradient(circle at top, rgba(59, 130, 246, 0.14), transparent 30%),
-    linear-gradient(180deg, #020617 0%, #050816 45%, #020617 100%);
-  color: #ffffff;
+  background: #0B0F19;
+  color: #FFFFFF;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
